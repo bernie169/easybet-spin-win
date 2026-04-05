@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-container: #FFD600;
+  --color-secondary: #ffaed8;
+  --color-on-secondary-fixed: #3c0029;
+  --color-surface: #131313;
+  --color-on-surface: #e5e2e1;
+  --color-on-surface-variant: #d0c6ab;
+  --color-outline-variant: #4d4632;
+  --color-surface-container-low: #1c1b1b;
+  --color-surface-container-high: #2a2a2a;
+  --color-surface-container-highest: #353534;
+  --color-primary-fixed-dim: #e9c400;
+
+  --font-headline: "Inter", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  --radius-DEFAULT: 1rem;
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body overflow-x-hidden;
+    min-height: 100dvh;
+  }
+}
+
+.glass-panel {
+  background: rgba(42, 42, 42, 0.8);
+  backdrop-filter: blur(24px);
+}
+
+.wheel-svg {
+  transform: rotate(-22.5deg);
+}
